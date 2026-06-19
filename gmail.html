@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+    <title>Gmail</title>
+</head>
+<body class="bg-white">
+
+    <!-- Header -->
+    <div class="border-b border-gray-200">
+        <div class="grid grid-cols-3 items-center px-4 py-2">
+
+            <!-- Left: Logo -->
+            <div class="flex items-center space-x-3">
+                <svg class="h-5 w-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 30" style="fill:#000000;">
+                    <path d="M 3 7 A 1.0001 1.0001 0 1 0 3 9 L 27 9 A 1.0001 1.0001 0 1 0 27 7 L 3 7 z M 3 14 A 1.0001 1.0001 0 1 0 3 16 L 27 16 A 1.0001 1.0001 0 1 0 27 14 L 3 14 z M 3 21 A 1.0001 1.0001 0 1 0 3 23 L 27 23 A 1.0001 1.0001 0 1 0 27 21 L 3 21 z"></path>
+                </svg>
+                <svg class="w-6 h-6" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><g id="SVGRepo_iconCarrier"> <path d="M2 11.9556C2 8.47078 2 6.7284 2.67818 5.39739C3.27473 4.22661 4.22661 3.27473 5.39739 2.67818C6.7284 2 8.47078 2 11.9556 2H20.0444C23.5292 2 25.2716 2 26.6026 2.67818C27.7734 3.27473 28.7253 4.22661 29.3218 5.39739C30 6.7284 30 8.47078 30 11.9556V20.0444C30 23.5292 30 25.2716 29.3218 26.6026C28.7253 27.7734 27.7734 28.7253 26.6026 29.3218C25.2716 30 23.5292 30 20.0444 30H11.9556C8.47078 30 6.7284 30 5.39739 29.3218C4.22661 28.7253 3.27473 27.7734 2.67818 26.6026C2 25.2716 2 23.5292 2 20.0444V11.9556Z" fill="white"></path> <path d="M22.0515 8.52295L16.0644 13.1954L9.94043 8.52295V8.52421L9.94783 8.53053V15.0732L15.9954 19.8466L22.0515 15.2575V8.52295Z" fill="#EA4335"></path> <path d="M23.6231 7.38639L22.0508 8.52292V15.2575L26.9983 11.459V9.17074C26.9983 9.17074 26.3978 5.90258 23.6231 7.38639Z" fill="#FBBC05"></path> <path d="M22.0508 15.2575V23.9924H25.8428C25.8428 23.9924 26.9219 23.8813 26.9995 22.6513V11.459L22.0508 15.2575Z" fill="#34A853"></path> <path d="M9.94811 24.0001V15.0732L9.94043 15.0669L9.94811 24.0001Z" fill="#C5221F"></path> <path d="M9.94014 8.52404L8.37646 7.39382C5.60179 5.91001 5 9.17692 5 9.17692V11.4651L9.94014 15.0667V8.52404Z" fill="#C5221F"></path> <path d="M9.94043 8.52441V15.0671L9.94811 15.0734V8.53073L9.94043 8.52441Z" fill="#C5221F"></path> <path d="M5 11.4668V22.6591C5.07646 23.8904 6.15673 24.0003 6.15673 24.0003H9.94877L9.94014 15.0671L5 11.4668Z" fill="#4285F4"></path> </g></svg>
+                <span class="text-gray-600 text-lg">Gmail</span>
+            </div>
+
+            <!-- Center: Search bar -->
+            <div class="flex justify-center">
+                <div class="flex items-center bg-gray-200 hover:bg-gray-300 rounded-full px-5 h-11 gap-3 w-full max-w-3xl">
+                    <svg class="w-5 h-5 text-gray-600 shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 50 50">
+                        <path fill="currentColor" d="M 21 3 C 11.621094 3 4 10.621094 4 20 C 4 29.378906 11.621094 37 21 37 C 24.710938 37 28.140625 35.804688 30.9375 33.78125 L 44.09375 46.90625 L 46.90625 44.09375 L 33.90625 31.0625 C 36.460938 28.085938 38 24.222656 38 20 C 38 10.621094 30.378906 3 21 3 Z M 21 5 C 29.296875 5 36 11.703125 36 20 C 36 28.296875 29.296875 35 21 35 C 12.703125 35 6 28.296875 6 20 C 6 11.703125 12.703125 5 21 5 Z"></path>
+                    </svg>
+                    <input type="text" placeholder="Search mail" class="flex-1 bg-transparent outline-none text-sm text-gray-700 placeholder-gray-500">
+                </div>
+            </div>
+
+            <!-- Right: Icons + Avatar -->
+            <div class="flex items-center justify-end gap-2">
+                <div class="p-2 rounded-full hover:bg-gray-100 cursor-pointer">
+                    <span class="material-symbols-outlined text-gray-600" style="font-size:22px">help</span>
+                </div>
+                <div class="p-2 rounded-full hover:bg-gray-100 cursor-pointer">
+                    <span class="material-symbols-outlined text-gray-600" style="font-size:22px">settings</span>
+                </div>
+                <div class="p-2 rounded-full hover:bg-gray-100 cursor-pointer">
+                    <span class="material-symbols-outlined text-gray-600" style="font-size:22px">apps</span>
+                </div>
+                <div class="w-8 h-8 rounded-full bg-violet-600 text-white text-sm font-medium flex items-center justify-center cursor-pointer">M</div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Layout -->
+    <div class="grid grid-cols-12 h-screen">
+
+        <!-- Sidebar -->
+        <div class="col-span-3 bg-gray-50 h-full flex flex-col justify-between py-4 px-2">
+
+            <div class="flex flex-col gap-1">
+
+                <!-- Compose -->
+                <div class="mb-2 px-2">
+                    <div class="flex items-center gap-3 bg-blue-100 rounded-2xl px-4 py-3 w-fit cursor-pointer hover:bg-blue-200">
+                        <span class="material-symbols-outlined text-gray-700" style="font-size:20px">edit</span>
+                        <span class="text-sm font-medium text-gray-700">Compose</span>
+                    </div>
+                </div>
+
+                <div id="nav-inbox" class="nav-item flex items-center gap-3 px-4 py-2 rounded-full bg-blue-100 cursor-pointer" onclick="navigate('inbox')">
+                    <span class="material-symbols-outlined text-gray-700" style="font-size:20px">inbox</span>
+                    <span class="text-sm font-semibold text-gray-800">Inbox</span>
+                    <span class="ml-auto text-sm text-gray-600">2,064</span>
+                </div>
+
+                <div id="nav-starred" class="nav-item flex items-center gap-3 px-4 py-2 rounded-full hover:bg-gray-200 cursor-pointer" onclick="navigate('starred')">
+                    <span class="material-symbols-outlined text-gray-600" style="font-size:20px">star</span>
+                    <span class="text-sm text-gray-700">Starred</span>
+                </div>
+
+                <div id="nav-snoozed" class="nav-item flex items-center gap-3 px-4 py-2 rounded-full hover:bg-gray-200 cursor-pointer" onclick="navigate('snoozed')">
+                    <span class="material-symbols-outlined text-gray-600" style="font-size:20px">schedule</span>
+                    <span class="text-sm text-gray-700">Snoozed</span>
+                </div>
+
+                <div id="nav-sent" class="nav-item flex items-center gap-3 px-4 py-2 rounded-full hover:bg-gray-200 cursor-pointer" onclick="navigate('sent')">
+                    <span class="material-symbols-outlined text-gray-600" style="font-size:20px">send</span>
+                    <span class="text-sm text-gray-700">Sent</span>
+                </div>
+
+                <div id="nav-drafts" class="nav-item flex items-center gap-3 px-4 py-2 rounded-full hover:bg-gray-200 cursor-pointer" onclick="navigate('drafts')">
+                    <span class="material-symbols-outlined text-gray-600" style="font-size:20px">draft</span>
+                    <span class="text-sm font-semibold text-gray-800">Drafts</span>
+                    <span class="ml-auto text-sm text-gray-500">9</span>
+                </div>
+
+                <div id="nav-purchases" class="nav-item flex items-center gap-3 px-4 py-2 rounded-full hover:bg-gray-200 cursor-pointer" onclick="navigate('purchases')">
+                    <span class="material-symbols-outlined text-gray-600" style="font-size:20px">shopping_bag</span>
+                    <span class="text-sm font-semibold text-gray-800">Purchases</span>
+                    <span class="ml-auto text-sm text-gray-500">140</span>
+                </div>
+
+                <div class="flex items-center gap-3 px-4 py-2 rounded-full hover:bg-gray-200 cursor-pointer">
+                    <span class="material-symbols-outlined text-gray-600" style="font-size:20px">expand_more</span>
+                    <span class="text-sm text-gray-700">More</span>
+                </div>
+
+                <div class="flex items-center justify-between px-4 py-3 mt-2">
+                    <span class="text-sm font-medium text-gray-700">Labels</span>
+                    <span class="material-symbols-outlined text-gray-500 cursor-pointer hover:bg-gray-200 rounded-full p-1" style="font-size:18px">add</span>
+                </div>
+
+            </div>
+
+            <!-- Upgrade -->
+            <div class="flex items-center gap-3 px-4 py-2 cursor-pointer hover:bg-gray-200 rounded-full">
+                <span class="material-symbols-outlined text-gray-600" style="font-size:20px">info</span>
+                <span class="text-sm text-gray-700">Upgrade</span>
+                <span class="material-symbols-outlined text-gray-500 ml-auto" style="font-size:20px">arrow_forward</span>
+            </div>
+
+        </div>
+
+        <!-- Messages body -->
+        <div class="col-span-8 bg-white flex flex-col">
+
+            <!-- Toolbar (shared) -->
+            <div class="flex items-center px-4 py-2 border-b border-gray-200 gap-2">
+                <input type="checkbox" class="shrink-0">
+                <div class="p-1 rounded-full hover:bg-gray-100 cursor-pointer">
+                    <span class="material-symbols-outlined text-gray-600" style="font-size:20px">refresh</span>
+                </div>
+                <div class="p-1 rounded-full hover:bg-gray-100 cursor-pointer">
+                    <span class="material-symbols-outlined text-gray-600" style="font-size:20px">more_vert</span>
+                </div>
+                <div class="ml-auto flex items-center gap-1 text-sm text-gray-500">
+                    <span id="pagination-label">1–50 of 2,458</span>
+                    <div class="p-1 rounded-full hover:bg-gray-100 cursor-pointer">
+                        <span class="material-symbols-outlined text-gray-600" style="font-size:20px">chevron_left</span>
+                    </div>
+                    <div class="p-1 rounded-full hover:bg-gray-100 cursor-pointer">
+                        <span class="material-symbols-outlined text-gray-600" style="font-size:20px">chevron_right</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- INBOX -->
+            <div id="section-inbox" class="mail-section">
+                <div class="flex border-b border-gray-200">
+                    <div class="flex items-center gap-2 px-6 py-3 border-b-2 border-blue-500 cursor-pointer">
+                        <span class="material-symbols-outlined text-blue-500" style="font-size:18px">inbox</span>
+                        <span class="text-sm font-medium text-blue-500">Primary</span>
+                    </div>
+                    <div class="flex items-center gap-2 px-6 py-3 hover:bg-gray-50 cursor-pointer">
+                        <span class="material-symbols-outlined text-gray-500" style="font-size:18px">local_offer</span>
+                        <span class="text-sm text-gray-600">Promotions</span>
+                        <span class="text-xs bg-blue-100 text-blue-600 rounded px-1">49</span>
+                    </div>
+                    <div class="flex items-center gap-2 px-6 py-3 hover:bg-gray-50 cursor-pointer">
+                        <span class="material-symbols-outlined text-gray-500" style="font-size:18px">people</span>
+                        <span class="text-sm text-gray-600">Social</span>
+                        <span class="text-xs bg-blue-100 text-blue-600 rounded px-1">5</span>
+                    </div>
+                    <div class="flex items-center gap-2 px-6 py-3 hover:bg-gray-50 cursor-pointer">
+                        <span class="material-symbols-outlined text-gray-500" style="font-size:18px">info</span>
+                        <span class="text-sm text-gray-600">Updates</span>
+                        <span class="text-xs bg-blue-100 text-blue-600 rounded px-1">12</span>
+                    </div>
+                </div>
+                <div class="flex items-center gap-3 px-4 py-2 border-b border-gray-100 hover:bg-gray-50 cursor-pointer font-semibold">
+                    <input type="checkbox" class="shrink-0">
+                    <span class="material-symbols-outlined text-gray-400 shrink-0" style="font-size:18px">star</span>
+                    <span class="w-40 shrink-0 text-sm truncate">Supabase</span>
+                    <span class="flex-1 text-sm truncate">Action required: security vulnerabilities detected <span class="font-normal text-gray-500">— Security issues require your attention</span></span>
+                    <span class="shrink-0 text-xs text-gray-500">Jun 16</span>
+                </div>
+                <div class="flex items-center gap-3 px-4 py-2 border-b border-gray-100 hover:bg-gray-50 cursor-pointer font-semibold">
+                    <input type="checkbox" class="shrink-0">
+                    <span class="material-symbols-outlined text-gray-400 shrink-0" style="font-size:18px">star</span>
+                    <span class="w-40 shrink-0 text-sm truncate">Project Management .</span>
+                    <span class="flex-1 text-sm truncate">Don't miss the new AI standard <span class="font-normal text-gray-500">— See the standard helping organizations apply AI with confidence.</span></span>
+                    <span class="shrink-0 text-xs text-gray-500">Jun 16</span>
+                </div>
+                <div class="flex items-center gap-3 px-4 py-2 border-b border-gray-100 hover:bg-gray-50 cursor-pointer font-semibold">
+                    <input type="checkbox" class="shrink-0">
+                    <span class="material-symbols-outlined text-gray-400 shrink-0" style="font-size:18px">star</span>
+                    <span class="w-40 shrink-0 text-sm truncate">Team Snapchat</span>
+                    <span class="flex-1 text-sm truncate">TITO, Remember This? <span class="font-normal text-gray-500">— On June 16, 2023...</span></span>
+                    <span class="shrink-0 text-xs text-gray-500">Jun 16</span>
+                </div>
+                <div class="flex items-center gap-3 px-4 py-2 border-b border-gray-100 hover:bg-gray-50 cursor-pointer font-semibold">
+                    <input type="checkbox" class="shrink-0">
+                    <span class="material-symbols-outlined text-gray-400 shrink-0" style="font-size:18px">star</span>
+                    <span class="w-40 shrink-0 text-sm truncate">OPay</span>
+                    <span class="flex-1 text-sm truncate">Transfer Successful <span class="font-normal text-gray-500">— Your transfer of ₦1500.00 is successful.</span></span>
+                    <span class="shrink-0 text-xs text-gray-500">Jun 16</span>
+                </div>
+                <div class="flex items-center gap-3 px-4 py-2 border-b border-gray-100 hover:bg-gray-50 cursor-pointer">
+                    <input type="checkbox" class="shrink-0">
+                    <span class="material-symbols-outlined text-gray-400 shrink-0" style="font-size:18px">star</span>
+                    <span class="w-40 shrink-0 text-sm truncate">Spotify 2</span>
+                    <span class="flex-1 text-sm truncate">Ewa joined Premium Duo <span class="text-gray-500">— Just to let you know that someone has joined you on Premium Duo.</span></span>
+                    <span class="shrink-0 text-xs text-gray-500">Jun 16</span>
+                </div>
+                <div class="flex items-center gap-3 px-4 py-2 border-b border-gray-100 hover:bg-gray-50 cursor-pointer">
+                    <input type="checkbox" class="shrink-0">
+                    <span class="material-symbols-outlined text-gray-400 shrink-0" style="font-size:18px">star</span>
+                    <span class="w-40 shrink-0 text-sm truncate">Apple</span>
+                    <span class="flex-1 text-sm truncate">Your invoice from Apple. <span class="text-gray-500">— Invoice APPLE ACCOUNT joshuaadeyomoye3@gmail.com BILLED TO MasterCard</span></span>
+                    <span class="shrink-0 text-xs text-gray-500">Jun 16</span>
+                </div>
+                <div class="flex items-center gap-3 px-4 py-2 border-b border-gray-100 hover:bg-gray-50 cursor-pointer">
+                    <input type="checkbox" class="shrink-0">
+                    <span class="material-symbols-outlined text-gray-400 shrink-0" style="font-size:18px">star</span>
+                    <span class="w-40 shrink-0 text-sm truncate">Google 4</span>
+                    <span class="flex-1 text-sm truncate">You shared some Google Account data with Claude <span class="text-gray-500">— Keep track of your Google Account data</span></span>
+                    <span class="shrink-0 text-xs text-gray-500">Jun 16</span>
+                </div>
+                <div class="flex items-center gap-3 px-4 py-2 border-b border-gray-100 hover:bg-gray-50 cursor-pointer">
+                    <input type="checkbox" class="shrink-0">
+                    <span class="material-symbols-outlined text-gray-400 shrink-0" style="font-size:18px">star</span>
+                    <span class="w-40 shrink-0 text-sm truncate">Cowrywise</span>
+                    <span class="flex-1 text-sm truncate">Your dividends have been reinvested <span class="text-gray-500">— Your dividends were reinvested Jun 15, 2026</span></span>
+                    <span class="shrink-0 text-xs text-gray-500">Jun 15</span>
+                </div>
+            </div>
+
+            <!-- STARRED -->
+            <div id="section-starred" class="mail-section hidden">
+                <div class="flex items-center gap-3 px-4 py-2 border-b border-gray-100 hover:bg-gray-50 cursor-pointer">
+                    <input type="checkbox" class="shrink-0">
+                    <span class="material-symbols-outlined text-yellow-400 shrink-0" style="font-size:18px">star</span>
+                    <span class="w-40 shrink-0 text-sm truncate font-semibold">Supabase</span>
+                    <span class="flex-1 text-sm truncate">Action required: security vulnerabilities detected <span class="text-gray-500">— Security issues require your attention</span></span>
+                    <span class="shrink-0 text-xs text-gray-500">Jun 16</span>
+                </div>
+                <div class="flex items-center gap-3 px-4 py-2 border-b border-gray-100 hover:bg-gray-50 cursor-pointer">
+                    <input type="checkbox" class="shrink-0">
+                    <span class="material-symbols-outlined text-yellow-400 shrink-0" style="font-size:18px">star</span>
+                    <span class="w-40 shrink-0 text-sm truncate font-semibold">OPay</span>
+                    <span class="flex-1 text-sm truncate">Transfer Successful <span class="text-gray-500">— Your transfer of ₦1500.00 is successful.</span></span>
+                    <span class="shrink-0 text-xs text-gray-500">Jun 16</span>
+                </div>
+            </div>
+
+            <!-- SNOOZED -->
+            <div id="section-snoozed" class="mail-section hidden flex flex-col items-center justify-center py-20 text-center">
+                <span class="material-symbols-outlined text-gray-300" style="font-size:64px">schedule</span>
+                <p class="text-gray-500 mt-4 text-sm">No snoozed conversations</p>
+            </div>
+
+            <!-- SENT -->
+            <div id="section-sent" class="mail-section hidden">
+                <div class="flex items-center gap-3 px-4 py-2 border-b border-gray-100 hover:bg-gray-50 cursor-pointer">
+                    <input type="checkbox" class="shrink-0">
+                    <span class="material-symbols-outlined text-gray-400 shrink-0" style="font-size:18px">star</span>
+                    <span class="w-40 shrink-0 text-sm truncate">To: John</span>
+                    <span class="flex-1 text-sm truncate">Meeting tomorrow <span class="text-gray-500">— Are we still on for tomorrow at 10am?</span></span>
+                    <span class="shrink-0 text-xs text-gray-500">Jun 15</span>
+                </div>
+                <div class="flex items-center gap-3 px-4 py-2 border-b border-gray-100 hover:bg-gray-50 cursor-pointer">
+                    <input type="checkbox" class="shrink-0">
+                    <span class="material-symbols-outlined text-gray-400 shrink-0" style="font-size:18px">star</span>
+                    <span class="w-40 shrink-0 text-sm truncate">To: HR Team</span>
+                    <span class="flex-1 text-sm truncate">Leave request <span class="text-gray-500">— Please find attached my leave request form.</span></span>
+                    <span class="shrink-0 text-xs text-gray-500">Jun 14</span>
+                </div>
+            </div>
+
+            <!-- DRAFTS -->
+            <div id="section-drafts" class="mail-section hidden">
+                <div class="flex items-center gap-3 px-4 py-2 border-b border-gray-100 hover:bg-gray-50 cursor-pointer">
+                    <input type="checkbox" class="shrink-0">
+                    <span class="material-symbols-outlined text-gray-400 shrink-0" style="font-size:18px">star</span>
+                    <span class="w-40 shrink-0 text-sm truncate text-red-500">Draft</span>
+                    <span class="flex-1 text-sm truncate">Project proposal <span class="text-gray-500">— I wanted to reach out regarding the upcoming project...</span></span>
+                    <span class="shrink-0 text-xs text-gray-500">Jun 13</span>
+                </div>
+                <div class="flex items-center gap-3 px-4 py-2 border-b border-gray-100 hover:bg-gray-50 cursor-pointer">
+                    <input type="checkbox" class="shrink-0">
+                    <span class="material-symbols-outlined text-gray-400 shrink-0" style="font-size:18px">star</span>
+                    <span class="w-40 shrink-0 text-sm truncate text-red-500">Draft</span>
+                    <span class="flex-1 text-sm truncate">Follow up <span class="text-gray-500">— Just following up on my previous email...</span></span>
+                    <span class="shrink-0 text-xs text-gray-500">Jun 12</span>
+                </div>
+            </div>
+
+            <!-- PURCHASES -->
+            <div id="section-purchases" class="mail-section hidden">
+                <div class="flex items-center gap-3 px-4 py-2 border-b border-gray-100 hover:bg-gray-50 cursor-pointer">
+                    <input type="checkbox" class="shrink-0">
+                    <span class="material-symbols-outlined text-gray-400 shrink-0" style="font-size:18px">star</span>
+                    <span class="w-40 shrink-0 text-sm truncate">Apple</span>
+                    <span class="flex-1 text-sm truncate">Your invoice from Apple. <span class="text-gray-500">— iCloud+ 1 month ₦900.00/month</span></span>
+                    <span class="shrink-0 text-xs text-gray-500">Jun 13</span>
+                </div>
+                <div class="flex items-center gap-3 px-4 py-2 border-b border-gray-100 hover:bg-gray-50 cursor-pointer">
+                    <input type="checkbox" class="shrink-0">
+                    <span class="material-symbols-outlined text-gray-400 shrink-0" style="font-size:18px">star</span>
+                    <span class="w-40 shrink-0 text-sm truncate">Spotify</span>
+                    <span class="flex-1 text-sm truncate">Your Spotify receipt <span class="text-gray-500">— Premium Duo monthly subscription</span></span>
+                    <span class="shrink-0 text-xs text-gray-500">Jun 10</span>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Right icon panel -->
+        <div class="col-span-1 bg-white border-l border-gray-200 flex flex-col items-center py-4 gap-2">
+            <div class="p-2 rounded-full hover:bg-gray-100 cursor-pointer">
+                <span class="material-symbols-outlined text-gray-600" style="font-size:22px">chat</span>
+            </div>
+            <div class="p-2 rounded-full hover:bg-gray-100 cursor-pointer">
+                <span class="material-symbols-outlined text-gray-600" style="font-size:22px">videocam</span>
+            </div>
+            <div class="p-2 rounded-full hover:bg-gray-100 cursor-pointer">
+                <span class="material-symbols-outlined text-gray-600" style="font-size:22px">workspaces</span>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        function navigate(section) {
+            // Hide all sections
+            document.querySelectorAll('.mail-section').forEach(el => el.classList.add('hidden'));
+            // Show the selected section
+            document.getElementById('section-' + section).classList.remove('hidden');
+            // Remove active state from all nav items
+            document.querySelectorAll('.nav-item').forEach(el => {
+                el.classList.remove('bg-blue-100');
+                el.classList.add('hover:bg-gray-200');
+            });
+            // Set active state on clicked nav item
+            const active = document.getElementById('nav-' + section);
+            active.classList.add('bg-blue-100');
+            active.classList.remove('hover:bg-gray-200');
+        }
+    </script>
+
+</body>
+</html>
